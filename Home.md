@@ -1,4 +1,4 @@
-![LM_Logo](https://github.com/sinafarzan/MyWebApi_2/tree/master/DocFx/images/LM_Logo1.png)
+![LM_Logo](https://github.com/sinafarzan/MyWebApi_2/tree/master/docs/images/LM_Logo.png)
 
 Welcome to the MyWebApi_2 wiki!
 
